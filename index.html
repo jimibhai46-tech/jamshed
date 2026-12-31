@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Jamshed ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Georgia,serif;
+ background:linear-gradient(135deg,#18091e,#641b4b,#210d30);
+ color:white;text-align:center;overflow-x:hidden;
+}
+.page{
+ display:none;min-height:100vh;padding:35px 16px 100px;
+ align-items:center;justify-content:center;flex-direction:column;
+ animation:fade .6s;
+}
+.page.active{display:flex}
+@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.card{
+ width:min(100%,620px);padding:25px 20px;
+ background:#ffffff12;border:1px solid #ff9acb;
+ border-radius:25px;box-shadow:0 0 28px #ff65a744;
+}
+h1{color:#ffd0e8;font-size:clamp(30px,7vw,45px);text-shadow:0 0 15px #ff5eaa}
+h2{color:#ffb9d8}
+p{font-size:18px;line-height:1.9}
+input{
+ width:100%;padding:14px;margin:10px 0;
+ border:1px solid #ff9acb;border-radius:12px;font-size:16px;
+}
+button{
+ border:0;border-radius:30px;padding:13px 23px;margin:8px;
+ background:linear-gradient(90deg,#ff4d9b,#b85be8);
+ color:white;font-size:16px;font-weight:bold;cursor:pointer;
+}
+.nav{
+ position:fixed;bottom:0;left:0;width:100%;padding:9px;
+ background:#180b20ee;display:none;
+}
+.big{font-size:45px}
+.letter{text-align:left;white-space:pre-line;line-height:2.1;font-size:18px}
+.heart{animation:pulse 1.2s infinite;font-size:36px}
+@keyframes pulse{50%{transform:scale(1.25)}}
+.flower{
+ position:fixed;top:-35px;pointer-events:none;
+ animation:fall linear forwards;z-index:10;
+}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
+</style>
+</head>
+<body>
+
+<!-- PAGE 0 LOGIN -->
+<section class="page active" id="p0">
+<div class="card">
+<div class="big">🌹💗🌹</div>
+<h1>A Special Surprise</h1>
+<h2>Welcome Jamshed ❤️</h2>
+<p>آپ کے لیے ایک بہت ہی خاص تحفہ!</p>
+<input id="username" placeholder="Enter Username">
+<input id="password" type="password" placeholder="Enter Password">
+<button onclick="login()">Open My Heart 💝</button>
+<p id="error" style="color:#ffb5d4"></p>
+<p>Asma Bibi 🌸</p>
+</div>
+</section>
+
+<!-- PAGE 1 -->
+<section class="page" id="p1">
+<div class="big">🌹🌷🌸🌺</div>
+<h1>Welcome My Jamshed</h1>
+<div class="card">
+<h2>Someone Special ❤️</h2>
+<p>کچھ لوگ زندگی میں ایسے آتے ہیں جن کی موجودگی سے ہر لمحہ خوبصورت لگنے لگتا ہے۔ اور آپ میرے لیے انہی خاص لوگوں میں سے ہیں۔</p>
+<p>آج یہ چھوٹا سا تحفہ صرف آپ کے نام ہے۔ 💗</p>
+<div class="heart">💕</div>
+</div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="p2">
+<h1>Flowers For You 💐</h1>
+<div class="card">
+<div class="big">🌹🌷🌸🌼🌺🦋</div>
+<h2>My Beautiful Wishes</h2>
+<p>جس طرح پھول اپنی خوشبو سے ماحول کو خوبصورت بنا دیتے ہیں، اسی طرح آپ میری زندگی کے خوبصورت احساسات میں شامل ہیں۔</p>
+<p>دعا ہے آپ کی زندگی ہمیشہ خوشیوں کے پھولوں سے مہکتی رہے۔</p>
+<div class="big">💐💗💐</div>
+</div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="p3">
+<h1>For You Jamshed 💖</h1>
+<div class="card">
+<p>آپ کا نام آتے ہی چہرے پر مسکراہٹ آ جائے تو سمجھ لیں کہ کوئی شخص دل کے کتنا قریب ہے۔</p>
+<p>آپ کی باتیں، آپ کا انداز اور آپ کی یادیں میرے لیے بہت خاص ہیں۔</p>
+<p>بس دل چاہتا ہے کہ آپ ہمیشہ خوش رہیں اور کبھی آپ کی مسکراہٹ کم نہ ہو۔</p>
+<div class="heart">❤️</div>
+</div>
+</section>
+
+<!-- PAGE 4 LOVE LETTER -->
+<section class="page" id="p4">
+<h1>My Love Letter 💌</h1>
+<div class="card">
+<div class="letter">میرے پیارے جمشید ❤️
+
+پتا ہے جمشید! کبھی کبھی انسان کے پاس اتنے احساسات ہوتے ہیں کہ سمجھ نہیں آتا کہاں سے شروع کرے اور کیا لکھے۔ آج میں بھی آپ کے لیے اپنے دل کی بہت سی باتیں لکھنا چاہتی ہوں۔
+
+آپ میرے لیے بہت خاص ہیں۔ آپ کا خیال آنا، آپ کی باتیں یاد کرنا اور آپ کے بارے میں سوچ کر مسکرا دینا، یہ سب میرے لیے بہت خوبصورت احساسات ہیں۔
+
+کاش میں آپ کو بتا سکتی کہ آپ میرے دل میں کتنی اہمیت رکھتے ہیں۔ آپ کی ایک مسکراہٹ میرے دن کو خوبصورت بنا سکتی ہے اور آپ کی خوشی میرے لیے بہت معنی رکھتی ہے۔
+
+میری خواہش ہے کہ آپ کی زندگی میں کبھی اداسی نہ آئے۔ جب آپ پریشان ہوں تو آپ کے پاس خوشی کی کوئی وجہ ضرور ہو، جب آپ تھک جائیں تو آپ کو سکون ملے، اور جب آپ کوئی خواب دیکھیں تو اللہ اسے حقیقت بنا دے۔
+
+میں چاہتی ہوں کہ آپ ہمیشہ ایسے ہی مسکراتے رہیں۔ آپ کو زندگی کی ہر وہ خوشی ملے جس کی آپ خواہش کرتے ہیں۔
+
+اور ہاں! ایک بات ہمیشہ یاد رکھیے گا، آپ میرے لیے صرف ایک نام نہیں بلکہ ایک بہت پیارا احساس ہیں۔ آپ کی اہمیت میرے لیے لفظوں سے کہیں زیادہ ہے۔
+
+اگر کبھی آپ کو یہ لگے کہ کوئی آپ کے لیے دل سے دعا کرتا ہے، تو سمجھ لیجیے گا کہ میری دعاؤں میں آپ کا نام ضرور شامل ہے۔
+
+آپ کی خوشی میری خوشی ہے، آپ کی مسکراہٹ میری پسندیدہ چیز ہے اور آپ کا خیال میرے دل کے بہت قریب ہے۔
+
+بس ہمیشہ میرے جمشید ایسے ہی خوش رہیں۔ ❤️
+
+بہت سارا پیار، ڈھیروں دعائیں اور بے شمار خوبصورت احساسات!
+
+ہمیشہ آپ کی،
+آپ کی پیاری زینی ❤️🌹</div>
+</div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="p5">
+<h1>My Promises 💞</h1>
+<div class="card">
+<p>❤️ آپ کی خوشی کی دعا ہمیشہ کروں گی۔</p>
+<p>🌹 آپ کی عزت اور اہمیت ہمیشہ دل میں رہے گی۔</p>
+<p>💗 آپ کے خوابوں کے پورا ہونے کی دعا کروں گی۔</p>
+<p>🦋 آپ کی مسکراہٹ ہمیشہ سلامت رہے۔</p>
+<p>✨ اللہ آپ کے ہر قدم میں آسانی فرمائے۔</p>
+</div>
+</section>
+
+<!-- PAGE 6 GAME -->
+<section class="page" id="p6">
+<h1>Choose A Heart 💝</h1>
+<div class="card">
+<p>جمشید! اپنے لیے ایک دل منتخب کریں۔</p>
+<button onclick="choose(0)">💗</button>
+<button onclick="choose(1)">💖</button>
+<button onclick="choose(2)">💝</button>
+<h2 id="message">آپ کا سرپرائز یہاں ہے!</h2>
+</div>
+</section>
+
+<!-- PAGE 7 DUA -->
+<section class="page" id="p7">
+<h1>A Special Dua 🤲</h1>
+<div class="card">
+<div class="big">🌙✨</div>
+<p>یا اللہ! جمشید کو ہمیشہ خوش رکھنا، ان کے نصیب اچھے کرنا، ان کی تمام پریشانیاں دور کرنا، ان کے خواب پورے کرنا اور انہیں صحت، سکون، کامیابی اور بے شمار خوشیاں عطا فرمانا۔</p>
+<h2>آمین یا رب العالمین ❤️</h2>
+</div>
+</section>
+
+<!-- PAGE 8 FINAL -->
+<section class="page" id="p8">
+<div class="big">🎉🌹💗🌹</div>
+<h1>One Last Thing!</h1>
+<div class="card">
+<h2>Dear Jamshed ❤️</h2>
+<p>آپ ہمیشہ میرے لیے خاص رہیں گے۔ یہ چھوٹا سا تحفہ آپ کے لیے میری محبت اور خوبصورت احساسات کی ایک یاد ہے۔</p>
+<p>اپنا بہت خیال رکھیے گا اور ہمیشہ مسکراتے رہیے گا۔</p>
+<div class="big">💐💝🦋</div>
+<h2>بہت سارا پیار!</h2>
+<h2>آپ کا Favorite Name 💖</h2>
+<h1>آپ کی زینی ❤️🌹</h1>
+<p>Asma Bibi 🌸</p>
+</div>
+</section>
+
+<div class="nav" id="nav">
+<button onclick="previous()">⬅ Back</button>
+<span id="counter">1 / 8</span>
+<button onclick="next()">Next ➜</button>
+</div>
+
+<script>
+let current=0;
+
+function login(){
+ const u=document.getElementById('username').value.trim().toLowerCase();
+ const p=document.getElementById('password').value;
+ if(u==='sohre sir g' && p==='20082026'){
+  showPage(1);
+  document.getElementById('nav').style.display='block';
+ }else{
+  document.getElementById('error').textContent='Username یا Password غلط ہے۔ دوبارہ کوشش کریں۔';
+ }
+}
+
+function showPage(n){
+ document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
+ document.getElementById('p'+n).classList.add('active');
+ current=n;
+ document.getElementById('counter').textContent=n+' / 8';
+ window.scrollTo(0,0);
+}
+
+function next(){
+ if(current<8)showPage(current+1);
+}
+function previous(){
+ if(current>1)showPage(current-1);
+}
+
+function choose(n){
+ const m=[
+ 'آپ کی زندگی خوشیوں سے بھر جائے، میرے جمشید! 🌸',
+ 'آپ کے سارے خواب پورے ہوں، ہمیشہ مسکراتے رہیں! 💖',
+ 'میری ہر دعا میں آپ کی خوشی شامل ہے! ❤️'
+ ];
+ document.getElementById('message').textContent=m[n];
+}
+
+function rain(){
+ const f=document.createElement('div');
+ f.className='flower';
+ f.textContent=['🌹','🌸','💗','🌷','💖','✨'][Math.floor(Math.random()*6)];
+ f.style.left=Math.random()*100+'vw';
+ f.style.fontSize=(18+Math.random()*22)+'px';
+ f.style.animationDuration=(5+Math.random()*5)+'s';
+ document.body.appendChild(f);
+ setTimeout(()=>f.remove(),10000);
+}
+setInterval(rain,650);
+</script>
+</body>
+</html>
